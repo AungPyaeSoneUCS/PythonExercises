@@ -1,0 +1,5 @@
+values = input("Enter values separated by spaces: ").split()
+as_list = list(values)
+as_tuple = tuple(values)
+print("List:", as_list, "Tuple:", as_tuple)
+print("List is mutable, tuple is not.")

@@ -1,0 +1,5 @@
+num_3=int(input("Enter num3"))
+num_1=int(input("Enter num1"))
+num_2=int(input("Enter num2"))
+total=num_3*(num_1+num_2)
+print("Total is",total)

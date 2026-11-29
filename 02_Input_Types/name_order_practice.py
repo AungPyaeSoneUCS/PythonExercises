@@ -1,0 +1,6 @@
+print()
+firstname=input("Enter your first name: ")
+lastname=input("Enter your last name: ")
+print("Hello there " + lastname + " " + firstname)
+print("Oops sorry, Hello there " + firstname + " " + lastname)
+print()

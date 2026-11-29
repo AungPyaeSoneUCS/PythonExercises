@@ -1,0 +1,5 @@
+weight = float(input("Enter weight in kg: "))
+height = float(input("Enter height in metres: "))
+bmi = weight / (height * height)
+print("BMI:", round(bmi, 2))
+print("Category:", "underweight" if bmi < 18.5 else "normal" if bmi < 25 else "overweight")

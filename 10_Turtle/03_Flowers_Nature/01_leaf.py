@@ -1,0 +1,41 @@
+from turtle import Turtle, Screen
+
+screen = Screen()
+screen.title("Nature Leaf")
+screen.setup(width=760, height=680)
+screen.bgcolor("#eff8ea")
+
+t = Turtle()
+t.speed(0)
+t.hideturtle()
+
+t.penup()
+t.goto(-140, -190)
+t.setheading(45)
+t.pendown()
+t.pensize(12)
+t.pencolor("#3f7d44")
+t.forward(320)
+
+t.penup()
+t.goto(-20, 20)
+t.setheading(20)
+t.pendown()
+t.pensize(2)
+t.pencolor("#2f6b42")
+t.fillcolor("#75b84d")
+t.begin_fill()
+t.circle(170, 70)
+t.circle(40, 110)
+t.circle(170, 70)
+t.end_fill()
+
+t.pencolor("#d9edc7")
+t.pensize(3)
+t.penup()
+t.goto(-65, -35)
+t.setheading(35)
+t.pendown()
+t.forward(145)
+
+screen.mainloop()
