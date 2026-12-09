@@ -11,7 +11,7 @@
 Every project is a single folder with its own script and README, and every one runs
 without downloads or API keys.
 
-[🌱 Basic](01_Basic/README.md) · [⚙️ Normal](02_Normal/README.md) · [🚀 Advanced](03_Advanced/README.md)
+[🌱 Basic](01_Basic/README.md) · [⚙️ Normal](02_Normal/README.md) · [🚀 Advanced](03_Advanced/README.md) · [🏠 Home](../README.md)
 
 </div>
 

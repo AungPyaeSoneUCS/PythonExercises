@@ -12,7 +12,7 @@
 Every folder contains a single Python script and its own README. Every project runs
 headlessly, uses synthetic audio, and needs no downloads, no microphone and no API keys.
 
-[🌱 Basic](01_Basic/README.md) · [⚙️ Intermediate](02_Intermediate/README.md) · [🚀 Advanced](03_Advanced/README.md) · [🧪 Expert](04_Expert/README.md)
+[🌱 Basic](01_Basic/README.md) · [⚙️ Intermediate](02_Intermediate/README.md) · [🚀 Advanced](03_Advanced/README.md) · [🧪 Expert](04_Expert/README.md) · [🏠 Home](../README.md)
 
 </div>
 
@@ -279,6 +279,6 @@ and to the previous and next project.
 
 <div align="center">
 
-[🌱 Basic](01_Basic/README.md) · [⚙️ Intermediate](02_Intermediate/README.md) · [🚀 Advanced](03_Advanced/README.md) · [🧪 Expert](04_Expert/README.md)
+[🌱 Basic](01_Basic/README.md) · [⚙️ Intermediate](02_Intermediate/README.md) · [🚀 Advanced](03_Advanced/README.md) · [🧪 Expert](04_Expert/README.md) · [🏠 Home](../README.md)
 
 </div>

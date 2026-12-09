@@ -3,26 +3,31 @@
 Files were renamed by what the code does and grouped into numbered folders.
 Use the number prefix to tell groups apart at a glance.
 
-1. **01_Hello_Variables** - hello world, variables, simple arithmetic, range/library demos
-2. **02_Input_Types** - user input, strings, type conversion, shape calculations
-3. **03_Conditions** - if / elif / else, comparisons, logical operators
-4. **04_Loops_Iteration** - for / while loops, ranges, tables, counting, sequences
-5. **05_Functions** - void and return functions, reusable calculations
-6. **06_Lists_Strings_Matrices** - lists, string indexing/slicing, matrices, vowel counts
-7. **07_Turtle_Graphics** - turtle drawings and patterns
-8. **08_Mini_Projects** - banking system, calculator, file handling, micro:bit traffic light
-9. **09_Projects** - archive of empty, incomplete, syntax-broken originals and IDE boilerplate
-10. **11_Asia_Flags** - no-input, polished turtle flag drawings for 48 Asian countries
-11. **12_OpenCV_Projects** - 150 numbered OpenCV projects in three levels: 50 basic, 50 normal, 50 advanced
-12. **13_NLP_Projects** - 150 numbered NLP projects in three levels: 50 basic, 50 normal, 50 advanced
-13. **14_Speech_Processing_Projects** - 200 numbered speech-processing projects in four levels: 50 basic, 50 intermediate, 50 advanced, 50 expert
+1. **[01_Hello_Variables](01_Hello_Variables/README.md)** - hello world, variables, simple arithmetic, conversions
+2. **[02_Input_Types](02_Input_Types/README.md)** - user input, strings, type conversion, shape calculations
+3. **[03_Conditions](03_Conditions/README.md)** - if / elif / else, comparisons, logical operators
+4. **[04_Loops_Iteration](04_Loops_Iteration/README.md)** - for / while loops, ranges, tables, counting, sequences
+5. **[05_Functions](05_Functions/README.md)** - void and return functions, reusable calculations
+6. **[06_Lists_Strings_Matrices](06_Lists_Strings_Matrices/README.md)** - lists, string indexing/slicing, matrices, vowel counts
+7. **[07_Turtle_Graphics](07_Turtle_Graphics/README.md)** - turtle drawings and patterns
+8. **[08_Mini_Projects](08_Mini_Projects/README.md)** - 150 console projects: banking, calculators, file handling, games
+9. **[09_Projects](09_Projects/README.md)** - archive of empty, incomplete, syntax-broken originals and IDE boilerplate
+10. **[10_Turtle](10_Turtle/README.md)** - 176 polished artworks in 10 themed groups plus the full A-Z alphabet
+11. **[11_Asia_Flags](11_Asia_Flags/README.md)** - no-input, polished turtle flag drawings for 48 Asian countries
+12. **[12_OpenCV_Projects](12_OpenCV_Projects/README.md)** - 150 numbered OpenCV projects in three levels: 50 basic, 50 normal, 50 advanced
+13. **[13_NLP_Projects](13_NLP_Projects/README.md)** - 150 numbered NLP projects in three levels: 50 basic, 50 normal, 50 advanced
+14. **[14_Speech_Processing_Projects](14_Speech_Processing_Projects/README.md)** - 200 numbered speech-processing projects in four levels: 50 basic, 50 intermediate, 50 advanced, 50 expert
+
+Every folder above has its own modern README with learning goals, a grouped file
+index and run commands. Each README links back to the root catalogue and to the
+previous and next folder.
 
 Notes:
 - All turtle files in folders 07, 10 and 11 are polished to run without any `input()` prompts, and every window stays open until you close it.
-- The 150 root files in `10_Turtle` were grouped into 10 themed subfolders, numbered `01` (easiest) upward within each theme. The full old → new mapping is at the end of this guide.
+- The 176 files in `10_Turtle` are grouped into 10 themed subfolders plus `Letters_A_Z`, numbered `01` (easiest) upward within each theme. Each group has its own README.
 - `10_Turtle/Letters_A_Z` holds 26 corrected, polished letters named `01_A_easy.py` through `26_Z_hard.py`; a short `10_Letters_Basic` group holds the six former root letter files.
 - Near-identical exercises were all kept; duplicates use numeric suffixes (e.g. count_even_odd_1.py, count_even_odd_2.py).
-- Files in 09_Projects were kept but not repaired or deleted. simple_calculator.py in 08_Mini_Projects also has a syntax error in the original code.
+- Files in 09_Projects were kept but not repaired or deleted. calculator_with_errors.py in 08_Mini_Projects also has a syntax error in the original code.
 - Some old filenames were misleading: age_check.py actually counts even/odd numbers, and the largest.py draws with turtle. Names here follow the actual code.
 - Every OpenCV project runs without downloaded assets: missing images fall back to a generated sample, and a supplied path is used when readable.
 - Every NLP project runs without downloads, API keys or datasets. Each one is a single file with built-in sample text, and its README shows real example output.
@@ -35,9 +40,9 @@ copy of `_helpers.py`, so any level folder can be run or moved on its own.
 
 | Folder | Projects | What it covers |
 | --- | ---: | --- |
-| `01_Basic` | 50 | Loading, colour channels, drawing, crops, resizing, warps, thresholds, blur and edges |
-| `02_Normal` | 50 | Histograms, morphology, contours, corners and features, Hough, template matching, warps, motion |
-| `03_Advanced` | 50 | Document scanning, OMR, plates and lanes, segmentation, HDR, stitching, calibration, tracking, counters, QR |
+| [`01_Basic`](12_OpenCV_Projects/01_Basic/README.md) | 50 | Loading, colour channels, drawing, crops, resizing, warps, thresholds, blur and edges |
+| [`02_Normal`](12_OpenCV_Projects/02_Normal/README.md) | 50 | Histograms, morphology, contours, corners and features, Hough, template matching, warps, motion |
+| [`03_Advanced`](12_OpenCV_Projects/03_Advanced/README.md) | 50 | Document scanning, OMR, plates and lanes, segmentation, HDR, stitching, calibration, tracking, counters, QR |
 
 Run a project from inside its level folder:
 
