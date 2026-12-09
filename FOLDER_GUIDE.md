@@ -15,6 +15,7 @@ Use the number prefix to tell groups apart at a glance.
 10. **11_Asia_Flags** - no-input, polished turtle flag drawings for 48 Asian countries
 11. **12_OpenCV_Projects** - 150 numbered OpenCV projects in three levels: 50 basic, 50 normal, 50 advanced
 12. **13_NLP_Projects** - 150 numbered NLP projects in three levels: 50 basic, 50 normal, 50 advanced
+13. **14_Speech_Processing_Projects** - 200 numbered speech-processing projects in four levels: 50 basic, 50 intermediate, 50 advanced, 50 expert
 
 Notes:
 - All turtle files in folders 07, 10 and 11 are polished to run without any `input()` prompts, and every window stays open until you close it.
@@ -25,6 +26,7 @@ Notes:
 - Some old filenames were misleading: age_check.py actually counts even/odd numbers, and the largest.py draws with turtle. Names here follow the actual code.
 - Every OpenCV project runs without downloaded assets: missing images fall back to a generated sample, and a supplied path is used when readable.
 - Every NLP project runs without downloads, API keys or datasets. Each one is a single file with built-in sample text, and its README shows real example output.
+- Every speech-processing project runs without downloads, API keys, datasets or a microphone. Each one generates synthetic audio with `numpy`, and its README shows real captured output.
 
 ## OpenCV projects (12_OpenCV_Projects)
 
@@ -73,6 +75,33 @@ All projects use the Python standard library. A handful of Advanced demos
 built-in sample text and prints a readable report, so no downloads or API keys
 are needed. See `13_NLP_Projects/README.md` for the complete catalogue with a
 link to every project README.
+
+
+## Speech processing projects (14_Speech_Processing_Projects)
+
+The speech workbook extends the same layout to four levels, with 50 numbered
+projects per level and one folder per project containing the script and its
+own README.
+
+| Folder | Projects | What it covers |
+| --- | ---: | --- |
+| `01_Basic` | 50 | Tone and noise generation, WAV I/O, editing, channels, resampling, RMS, ZCR, echo |
+| `02_Intermediate` | 50 | Framing, windowing, STFT, spectrograms, Mel features, FIR filters, VAD, pitch |
+| `03_Advanced` | 50 | MFCCs, LPC and formants, cepstrum, spectral subtraction, GMM/HMM, DTW, classification |
+| `04_Expert` | 50 | Pipelines, enhancement, vocoders, TTS, keyword spotting, speaker ID, end-to-end systems |
+
+Run a project from inside its folder:
+
+```powershell
+cd 14_Speech_Processing_Projects\01_Basic\01_generate_sine_wave
+python generate_sine_wave.py
+```
+
+Every project uses `numpy` plus the Python standard library and synthesizes its
+own audio, so no microphone, downloaded WAV files or API keys are needed. Each
+script prints a readable report, and its README shows real captured output plus
+previous/next navigation. See `14_Speech_Processing_Projects/README.md` for the
+complete catalogue with a link to every project README.
 
 
 ## Original file -> New file

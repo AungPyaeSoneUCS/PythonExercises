@@ -1,0 +1,63 @@
+<div align="center">
+
+# Delay a Signal
+
+![Level](https://img.shields.io/badge/Level-Basic-22c55e?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Audio](https://img.shields.io/badge/Audio-Synthetic%20%2F%20WAV-0ea5e9?style=for-the-badge)
+
+**Speech Processing Project 31 of 50 - 🌱 Basic**
+
+Shift a signal in time by padding zeros.
+
+[Speech Home](../../README.md) · [🌱 Basic index](../README.md) · [<- Prev](../30_dtmf_tone/README.md) · [Next ->](../32_mix_three_tones/README.md)
+
+</div>
+
+---
+
+## What it does
+
+Delaying audio is the building block of echo and alignment.
+
+## Run it
+
+```powershell
+cd 14_Speech_Processing_Projects/01_Basic/31_delay_signal
+python delay_signal.py
+```
+
+This project uses **NumPy** (`python -m pip install numpy`); everything else is in the Python standard library.
+
+## Example output
+
+```text
+Delay samples: 1600
+Delay ms: 100.0
+Original length: 4800
+Delayed length: 6400
+```
+
+## How it works
+
+1. Create tone.
+2. Pad zeros at start.
+3. Report delay.
+
+## Concepts
+
+Delay | Shift | Time
+
+## Try this next
+
+- Change the sample rate or duration and listen to how the result changes when you save a WAV file.
+- Feed a real WAV file into the script instead of the synthetic signal and compare the output.
+- Try a different window size or parameter and inspect how the numbers shift.
+
+---
+
+<div align="center">
+
+[Speech Home](../../README.md) · [🌱 Basic index](../README.md) · [<- Prev](../30_dtmf_tone/README.md) · [Next ->](../32_mix_three_tones/README.md)
+
+</div>
