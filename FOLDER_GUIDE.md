@@ -13,6 +13,7 @@ Use the number prefix to tell groups apart at a glance.
 8. **08_Mini_Projects** - banking system, calculator, file handling, micro:bit traffic light
 9. **09_Projects** - archive of empty, incomplete, syntax-broken originals and IDE boilerplate
 10. **11_Asia_Flags** - no-input, polished turtle flag drawings for 48 Asian countries
+11. **12_OpenCV_Projects** - 150 numbered OpenCV projects in three levels: 50 basic, 50 normal, 50 advanced
 
 Notes:
 - All turtle files in folders 07, 10 and 11 are polished to run without any `input()` prompts, and every window stays open until you close it.
@@ -21,6 +22,31 @@ Notes:
 - Near-identical exercises were all kept; duplicates use numeric suffixes (e.g. count_even_odd_1.py, count_even_odd_2.py).
 - Files in 09_Projects were kept but not repaired or deleted. simple_calculator.py in 08_Mini_Projects also has a syntax error in the original code.
 - Some old filenames were misleading: age_check.py actually counts even/odd numbers, and the largest.py draws with turtle. Names here follow the actual code.
+- Every OpenCV project runs without downloaded assets: missing images fall back to a generated sample, and a supplied path is used when readable.
+
+## OpenCV projects (12_OpenCV_Projects)
+
+The OpenCV workbook is progressive. Each level has 50 numbered files and its own
+copy of `_helpers.py`, so any level folder can be run or moved on its own.
+
+| Folder | Projects | What it covers |
+| --- | ---: | --- |
+| `01_Basic` | 50 | Loading, colour channels, drawing, crops, resizing, warps, thresholds, blur and edges |
+| `02_Normal` | 50 | Histograms, morphology, contours, corners and features, Hough, template matching, warps, motion |
+| `03_Advanced` | 50 | Document scanning, OMR, plates and lanes, segmentation, HDR, stitching, calibration, tracking, counters, QR |
+
+Run a project from inside its level folder:
+
+```powershell
+cd 12_OpenCV_Projects\01_Basic
+python 01_load_and_show.py
+python 26_crop_region.py C:\photos\cat.jpg
+```
+
+Every file defines `main(path=None, show=True)` and returns the processed image.
+`show=False` runs headless, which is how all 150 files are smoke-tested. See
+`12_OpenCV_Projects/README.md` for the complete project list and descriptions.
+
 
 ## Original file -> New file
 | Original | New |
