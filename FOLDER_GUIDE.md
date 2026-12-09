@@ -14,6 +14,7 @@ Use the number prefix to tell groups apart at a glance.
 9. **09_Projects** - archive of empty, incomplete, syntax-broken originals and IDE boilerplate
 10. **11_Asia_Flags** - no-input, polished turtle flag drawings for 48 Asian countries
 11. **12_OpenCV_Projects** - 150 numbered OpenCV projects in three levels: 50 basic, 50 normal, 50 advanced
+12. **13_NLP_Projects** - 150 numbered NLP projects in three levels: 50 basic, 50 normal, 50 advanced
 
 Notes:
 - All turtle files in folders 07, 10 and 11 are polished to run without any `input()` prompts, and every window stays open until you close it.
@@ -23,6 +24,7 @@ Notes:
 - Files in 09_Projects were kept but not repaired or deleted. simple_calculator.py in 08_Mini_Projects also has a syntax error in the original code.
 - Some old filenames were misleading: age_check.py actually counts even/odd numbers, and the largest.py draws with turtle. Names here follow the actual code.
 - Every OpenCV project runs without downloaded assets: missing images fall back to a generated sample, and a supplied path is used when readable.
+- Every NLP project runs without downloads, API keys or datasets. Each one is a single file with built-in sample text, and its README shows real example output.
 
 ## OpenCV projects (12_OpenCV_Projects)
 
@@ -46,6 +48,31 @@ python 26_crop_region.py C:\photos\cat.jpg
 Every file defines `main(path=None, show=True)` and returns the processed image.
 `show=False` runs headless, which is how all 150 files are smoke-tested. See
 `12_OpenCV_Projects/README.md` for the complete project list and descriptions.
+
+
+## NLP projects (13_NLP_Projects)
+
+The NLP workbook mirrors the OpenCV layout: three levels, 50 numbered projects
+per level, one folder per project with the script and its own README.
+
+| Folder | Projects | What it covers |
+| --- | ---: | --- |
+| `01_Basic` | 50 | Tokenization, cleaning, regex extraction, counting, string transforms, simple statistics |
+| `02_Normal` | 50 | N-grams, TF-IDF, similarity, stemming, POS rules, readability, retrieval, phonetics |
+| `03_Advanced` | 50 | Classifiers, HMMs, embeddings, topic models, clustering, tokenizers, evaluation, attention |
+
+Run a project from inside its folder:
+
+```powershell
+cd 13_NLP_Projects\01_Basic\01_tokenize_words
+python tokenize_words.py
+```
+
+All projects use the Python standard library. A handful of Advanced demos
+(embeddings, attention, topic models) also use `numpy`. Every script has a
+built-in sample text and prints a readable report, so no downloads or API keys
+are needed. See `13_NLP_Projects/README.md` for the complete catalogue with a
+link to every project README.
 
 
 ## Original file -> New file

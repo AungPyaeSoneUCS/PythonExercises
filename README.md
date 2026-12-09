@@ -18,9 +18,10 @@ A progressive collection of Python practice files, turtle graphics, and console 
 | `10_Turtle` | 150 | Renamed turtle gallery in 10 themed easy-to-hard subfolders |
 | `11_Asia_Flags` | 48 | Beautiful no-input turtle flag drawings for Asian countries |
 | `12_OpenCV_Projects` | 150 | OpenCV image processing: 50 basic, 50 normal, 50 advanced projects |
+| `13_NLP_Projects` | 150 | NLP text processing: 50 basic, 50 normal, 50 advanced projects |
 | `10_Turtle/Letters_A_Z` | 26 | Corrected A-Z turtle letters, ordered easy to difficult |
 
-Total: **856 Python/text files** across the folders, plus this README, `FOLDER_GUIDE.md`, and the OpenCV project guide.
+Total: **1161 Python/text files** across the folders, plus this README, `FOLDER_GUIDE.md`, the OpenCV project guide, and the NLP project guide.
 
 ### `10_Turtle` themed groups (easy → hard)
 
@@ -49,11 +50,14 @@ python "10_Turtle\04_Animals\05_cat_face.py"
 python "11_Asia_Flags\flag_japan.py"
 python "10_Turtle\Letters_A_Z\01_A_easy.py"
 cd "12_OpenCV_Projects\01_Basic"; python 01_load_and_show.py
+cd "13_NLP_Projects\01_Basic\01_tokenize_words"; python tokenize_words.py
 ```
 
 Exercise and project files in folders 01-08 ask questions with `input()`. Type an answer and press Enter.
 
 The 150 OpenCV files need `opencv-python` and `numpy` (`python -m pip install opencv-python numpy`). Run them from inside their level folder so `_helpers.py` can be imported. Every OpenCV project generates its own sample image, so no downloads are required; pass an image path as the first argument to use your own photo. See `12_OpenCV_Projects/README.md` for the full project list.
+
+The 150 NLP projects are self-contained single files and use only the Python standard library, except a few Advanced embedding and attention demos that also use `numpy`. There are no datasets to download and no API keys. Each project folder contains its own README with sample output and previous/next navigation. Start at `13_NLP_Projects/README.md` for the full catalogue.
 
 All turtle files in folders 07, 10, and 11 are polished standalone artworks with **no input required**. They use fixed attractive colours and sizes, a soft background, a window title, and a clean finish. Every window stays open until you close it. `10_Turtle` is split into the themed groups below; inside each group, `01` is the easiest and the highest number is the hardest.
 
@@ -68,5 +72,6 @@ All turtle files in folders 07, 10, and 11 are polished standalone artworks with
 - The A-Z letters were fixed so their sparkle colours are valid; all 269 turtle scripts now run through to `mainloop()` and stay open.
 - Near-duplicate exercises were kept with numeric suffixes so no original work was lost.
 - `12_OpenCV_Projects` is split into `01_Basic`, `02_Normal`, and `03_Advanced`, with 50 numbered, runnable projects in each level. Each level has its own `_helpers.py` and an `output/` folder for saved results.
+- `13_NLP_Projects` follows the same three-level layout with 50 projects per level. Every project runs immediately with built-in sample text, prints a readable report, and links to the rest of the collection from its README.
 
 For the full original-to-new filename mapping, see `FOLDER_GUIDE.md`.
